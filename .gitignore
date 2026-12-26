@@ -1,0 +1,11 @@
+.venv/
+modelos/
+*__transcripcion_local*.txt
+*__borrador_veloz*.txt
+*.estado
+*.m4a
+*.mp3
+*.wav
+*.opus
+__pycache__/
+.DS_Store

@@ -1,0 +1,5 @@
+mlx-audio==0.6.10
+mlx==0.32.5
+numpy==2.5.5
+tokenizers==0.23.3
+huggingface_hub==2.6.0
